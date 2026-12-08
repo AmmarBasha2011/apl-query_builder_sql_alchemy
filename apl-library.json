@@ -1,0 +1,20 @@
+{
+  "name": "query_builder_sql_alchemy",
+  "package": "query-builder-sql-alchemy",
+  "version": "1.0.0",
+  "title": "مكتبة query_builder_sql_alchemy — مكتبة QueryBuilderSqlAlchemy للغة APL للغة APL",
+  "description": "مكتبة QueryBuilderSqlAlchemy للغة APL. كلمات عربية للغة APL تلف حزمة QueryBuilderSqlAlchemy.",
+  "entry": "query_builder_sql_alchemy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "query-builder-sql-alchemy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "query_builder_sql_alchemy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-query_builder_sql_alchemy"
+}
