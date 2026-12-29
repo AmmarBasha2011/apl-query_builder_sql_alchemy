@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة query_builder_sql_alchemy للغة APL
 
 مكتبة QueryBuilderSqlAlchemy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `QueryBuilderSqlAlchemy`.
